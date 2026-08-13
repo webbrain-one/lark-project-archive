@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <h1>lark-project-archive</h1>
   <p>
@@ -229,6 +231,8 @@ lark-project-archive/
 │   ├── doc_template.md                 # 翻译文档模板
 │   ├── report_template.md              # 分析报告模板（8 章）
 │   └── guide_template.md              # 产品说明书模板（12 章）
+├── scripts/
+│   └── lark_cli_json.py                # 安全传递 JSON 参数的辅助脚本
 ├── evals/
 │   └── evals.json                      # 53 个触发测试用例
 ├── LICENSE
